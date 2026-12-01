@@ -57,6 +57,7 @@ cask "google-gemini"
 cask "grok-bot"
 
 # Casks — apps
+cask "beekeeper-studio"
 cask "easydict"
 cask "google-chrome"
 cask "thaw"
