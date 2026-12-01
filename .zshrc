@@ -115,3 +115,7 @@ export PATH="$HOME/.local/bin:$PATH"
 if command -v proto >/dev/null 2>&1; then
   eval "$(proto activate zsh)"
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/jie/.local/bin:$PATH"
