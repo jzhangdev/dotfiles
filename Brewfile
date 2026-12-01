@@ -46,6 +46,7 @@ cask "ghostty"
 cask "sublime-merge"
 cask "sublime-text"
 cask "visual-studio-code"
+cask "zed"
 
 # Casks — AI / coding tools
 cask "chatgpt"
